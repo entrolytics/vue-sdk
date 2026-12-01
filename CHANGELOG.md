@@ -5,6 +5,10 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+### Removed
+
+- Leftover test tooling: Vitest lint settings, test-file excludes and test commands in the contributor docs.
+
 ## [3.0.5] - 2026-11-28
 
 ### Changed
