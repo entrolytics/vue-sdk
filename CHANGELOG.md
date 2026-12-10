@@ -5,6 +5,10 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+### Changed
+
+- Dependencies updated to their latest releases; built and released with pnpm 12.29.0.
+
 ### Removed
 
 - Leftover test tooling: Vitest lint settings, test-file excludes and test commands in the contributor docs.
