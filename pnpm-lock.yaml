@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@entrolytics/shared':
-        specifier: ^3.2.2
-        version: 3.2.2
+        specifier: ^3.2.4
+        version: 3.2.4
       vue-router:
         specifier: '>=5.0.2'
         version: 5.7.0(@vue/compiler-sfc@3.5.47)(rolldown@1.5.0)(vue@3.5.47(typescript@7.2.0-dev.20261210.1))
@@ -244,8 +244,8 @@ packages:
     resolution: {integrity: sha512-lEAb30uuZWs3Ws32qKeh6nWBFz5j9z+Ek8U64bNGkK1VDfd262tjPEFd6c11N9nHFvFGEnAEDTgYcM5VV+AQdA==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
-  '@entrolytics/shared@3.2.2':
-    resolution: {integrity: sha512-+V0EgIAuIaMLnjU6LHuu7fJuGX0M/Q/BaGhfF72BRQBnpon7+/1bXVFMhscqgX9WXre9Vh9dbvEBG84A98VLJA==}
+  '@entrolytics/shared@3.2.4':
+    resolution: {integrity: sha512-7+Arx59Mvl1g1eVr/cUGFLX5z93EXE2pN0NogDjuAGOEDGGx4D30O7QvhZYFRbY5jCZy9R+D6SM4pDO7OEgogQ==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -1123,7 +1123,7 @@ snapshots:
       '@babel/helper-string-parser': 8.1.5
       '@babel/helper-validator-identifier': 8.1.5
 
-  '@entrolytics/shared@3.2.2': {}
+  '@entrolytics/shared@3.2.4': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
