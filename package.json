@@ -54,7 +54,7 @@
     "@entrolytics/shared": "^3.2.4"
   },
   "devDependencies": {
-    "oxfmt": "^0.83.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.98.0",
     "tsdown": "^0.23.10",
     "typescript": "next",
